@@ -1,3 +1,18 @@
+== 10.0.2 ==
+
+New
+- Contest logs: Mode category offers only the contest's own modes.
+- Contest Settings: choose which windows open for each contest.
+- CW Macros: a "Sends:" strip shows what the macro will send as you type.
+- Macro keys show on hover what they will send.
+- CW Decoder: a red Clear key empties the text.
+- CW Decoder: "network" is now called "AI decoder".
+
+Fixed
+- CW Decoder: the AI decoder reads better after a pause, on a weak or bad fist.
+- CW Macros: Esc and Enter no longer close the window.
+- CW keyer: the CQ key's tip no longer disappears.
+
 == 10.0.1 ==
 
 New
