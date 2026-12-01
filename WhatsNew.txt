@@ -1,3 +1,23 @@
+== 10.0.1 ==
+
+New
+- CW: macro sets. Keep several sets of macros and switch between them.
+- CW: {MACROSET:name} switches to that macro set after sending.
+- CW: the active macro set shows on the title bar and the keyer; click it to pick another.
+- CW: the ; and ' keys send their own macros while the keyer is open.
+- CW: right-click a macro key to edit that macro.
+- CW Macros: drag a key up or down to move its row.
+- Keep on top: an up-arrow button on eight windows.
+- Alerts: right-click a callsign to remove it.
+- Exchange shows "(received)" outside a contest.
+- SSB PC messages: the radio's input is set to USB for the message, then put back (22 radios).
+- CW: QRL? is asked only after the frequency moves.
+
+Fixed
+- Icom CW by CAT: the first letter is no longer lost.
+- Log table: part of a callsign no longer lists other stations.
+- Confirmations show in every window that shows the contact.
+
 == 10.0.0 ==
 
 New
