@@ -1,3 +1,38 @@
+== 10.0.3 ==
+
+New
+- Radio Control Panel: three memories per band, like the IC-7610's band stacking.
+- Radio Control Panel: right-click the band buttons to reset band memories.
+- A menu pointer shows where a right-click opens a menu.
+- CW macros are kept in one shared file, the same for every copy of HolyLogger.
+- CW macros: each macro key can have its own color.
+- CW Macros: rename a macro set on its tab; the tab row scrolls.
+- Esc stops all CW going out, from any CW window.
+- CW and RTTY decoders: Save text key writes the text to a dated file.
+- Contest Settings: each subject in its own frame.
+- Contest Settings: Logging Service per contest (eQSL, QRZ, Club Log, LoTW).
+- Contest Settings: Copy new QSOs into another log.
+- Contest Settings: Radio Setup per contest (band and mode).
+- Contest Settings: Special radio commands per contest, with ready-made commands for 23 radio models.
+- Contest Settings: choose which macro sets a contest uses.
+- Contest Settings: choose the log table columns and their order per contest.
+- Contest Settings: save the decoder text by itself during the contest.
+- Contests: UTC and 599 filled in by themselves; the radio is set to the contest mode.
+- Contests: exchange boxes refuse wrong entries.
+- Contests: a warning when you add a QSO with an empty exchange box.
+- Contest list: rules check and Last Update date.
+- Log Manager: Rename, Delete and Edit Contest Settings on the right-click menu.
+- Log table: two-digit year and two-line headers make the columns narrower.
+- Title bar: long names end in "..." and show in full on hover.
+
+Fixed
+- Contest list: wrong dates, missing bands and dead rules links.
+- Log table: the sideways scroll bar shows also when the log is empty.
+- Log table: no empty column after the last one.
+- Upload Queue: says when a service is off or not set up, with an Open Options button.
+- CW keyer: the "CW Keyer" title is never covered.
+- Contest: the Macro buttons frame is no longer cut off.
+
 == 10.0.2 ==
 
 New
