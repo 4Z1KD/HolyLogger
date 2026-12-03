@@ -1,3 +1,11 @@
+== 10.0.4 ==
+
+New
+- CW key: CW can be keyed through the radio's own USB cable - no keying cable needed.
+- CW key: HolyLogger checks the radio's USB keying setting and offers to set it (14 radios).
+- CW key: when it cannot send, it says why, and whether your radio can key over USB.
+- Radio Control Panel: the SSB button shows U or L; press it again to swap USB and LSB.
+
 == 10.0.3 ==
 
 New
