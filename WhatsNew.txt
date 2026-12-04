@@ -1,3 +1,29 @@
+== 10.0.5 ==
+
+New
+- Radio Control Panel: split has two sides, Chase DX and I am DX.
+- Split: the transmit frequency has its own LED; RX and TX are marked.
+- Split: in Chase DX the mouse wheel cannot move the listening frequency by mistake.
+- CW macros: {RUN:name} starts a program on this computer.
+- Log Workshop: a Statistics button gives the QSO and DXCC statistics of the QSOs listed.
+- Statistics: the Confirmed column shows the number of confirmed QSOs per country.
+- Statistics: click that number to see those QSOs in the Log Workshop.
+- Statistics: the ARRL folder shows the number of granted QSOs per country.
+- Statistics: the Country headers show how many countries are listed.
+- Statistics: the Club Log folder is back.
+- Statistics: a new Potential Certificates folder, still empty.
+
+Fixed
+- LoTW, QRZ, eQSL and Club Log checks keep the confirmations of an older callsign in the same log.
+- If a first LoTW check removed confirmations, press Get All LoTW Confirmations once.
+- Statistics: clicking a country always opens its QSOs.
+- Statistics: the window follows the log after an import, Undo or Remove Duplicates.
+- Undo of a delete puts all the QSOs back, or none.
+
+Faster
+- HolyLogger starts faster.
+- Undo of a big delete is faster.
+
 == 10.0.4 ==
 
 New
