@@ -1,3 +1,27 @@
+== 10.0.6 ==
+
+New
+- Cluster: DXpeditions have a yellow frame, and you can get an alert for them.
+- Statistics: Potential Certificates lists the ARRL DXCC certificates and what is still missing.
+- Statistics: the ARRL Worked All States certificates.
+- Statistics: a polar map of the confirmed QSOs for the certificate you click.
+- Statistics: the paper QSL cards still to send to the ARRL.
+- Statistics: the Paper QSL folder shows the number of confirmed QSOs.
+- Log table and Log Workshop: a Granted column shows the ARRL award credit.
+- QRZ: free members can load their QSOs into the QRZ logbook through a file.
+- View > Reset Window Layout puts the panel, log, Cluster and CW decoder side by side.
+- CW decoder: your own callsign shows in orange.
+- First start after updating from an old version: only the log, Cluster and Radio Control Panel open.
+
+Fixed
+- Updating from version 8 no longer stops with "Failed to connect to DB".
+- A full confirmation check no longer clears the ticks of an older callsign.
+- Your settings are kept after an update.
+- Frequency box without CAT: MHz, kHz or Hz are understood, and mistakes are explained.
+- WAS reports say when a full LoTW check is needed.
+- Map: no white box at start.
+- Delete Log: clearer messages and a red Delete button.
+
 == 10.0.5 ==
 
 New
