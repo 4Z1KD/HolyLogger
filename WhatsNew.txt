@@ -1,3 +1,37 @@
+== 10.0.7 ==
+
+New
+- CW decoder: a second AI model reads weak signals.
+- Statistics: Achievements Summary, a short look at what you worked, confirmed and can apply for.
+- Statistics: eQSL awards (eDX, eDX100, eWAC, eWAS, eZ40).
+- Statistics: QRZ Operating Awards.
+- Statistics: ARRL VUCC grid square awards.
+- Statistics: DXCC Honor Roll and #1 Honor Roll.
+- Certificates: each report has a "What to do next" box.
+- Certificates: each report shows when LoTW was last checked, with a Check LoTW Updates button.
+- Cluster: an alert for spots that a certificate still needs.
+- Copy QSOs, or a whole log, into another log.
+- View > Window Layout: save your own layout and put it back.
+- Send Log: IARC Event shows the IARC logo and the log name.
+- CW Macros: click a key's name to change it.
+- A new installation starts with ready-made settings.
+- The screens say "entity" where the ARRL counts entities.
+
+Fixed
+- HolyLogger no longer hangs when the Statistics window closes.
+- One Enter logs the QSO while the callsign suggestion list is open.
+- CW decoder: rows no longer go blank for a moment.
+- CW decoder: your callsign stays orange with another callsign's log open.
+- Some settings were skipped at start; now they are read.
+- The log no longer runs under the Cluster at start.
+- Frequency box without CAT: a number that fits two bands lets you pick the band.
+- Google Drive Sync: a full confirmation check no longer undoes an edit from another computer.
+- Google Drive Sync: two computers changing the same QSO at once end the same.
+
+Faster
+- Google Drive Sync sends only the part of the diary that changed, once all your computers have 10.0.7.
+- Google Drive Sync: closing HolyLogger is quick.
+
 == 10.0.6 ==
 
 New
