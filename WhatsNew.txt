@@ -1,3 +1,16 @@
+== 10.0.8 ==
+
+New
+- My Favorite Channels: the window is as wide as the table.
+- My Favorite Channels: drag the Name and Frequency column edges.
+- My Favorite Channels: Add button for a new channel; Delete removes the empty row too.
+- Achievements Summary: 5-Band DXCC added.
+- User Manual: the screen size for the full layout.
+
+Fixed
+- My Favorite Channels: the frequency is easy to read while its row is selected.
+- eQSL, QRZ, Club Log: a server error is shown as an error, not as "no new confirmations".
+
 == 10.0.7 ==
 
 New
