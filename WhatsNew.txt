@@ -1,3 +1,22 @@
+== 10.0.9 ==
+
+New
+- Tools > Setup Wizard: a guided tour that helps you set up HolyLogger, step by step.
+- Setup Wizard: every Options page, the main window and its menus, the macro buttons, the map, the CW Keyer and the CW Decoder.
+- CW Decoder: says a callsign aloud when QRZ.com confirms it (Options > General > CW Decoder).
+- CW Decoder: a red bar in the text marks a band change.
+- Alerts: alert on every spot in the bands you tick.
+- Cluster: a pinned alert's pop-up says why it is an alert.
+- Updates: checked every hour while HolyLogger is open.
+- Updates: Remind me later and Do not show again.
+- My Favorite Channels: double-click a column edge to fit it.
+- The installer ends with a Launch HolyLogger box.
+
+Fixed
+- My Favorite Channels: setting a channel no longer closes the window.
+- My Favorite Channels: Delete asks first.
+- Import: every ADIF ham band is accepted.
+
 == 10.0.8 ==
 
 New
