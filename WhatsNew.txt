@@ -1,3 +1,18 @@
+== 10.0.11 ==
+
+New
+- CW Decoder: rest the mouse on a green callsign to see its QRZ card, with the country flag.
+- CW Decoder: Ctrl+D opens and closes it.
+- Ctrl+K and Ctrl+D work from any HolyLogger window.
+- Options: open the CW Keyer or the CW Decoder on any switching to CW.
+- Options: CW Decoder on band switch - leave the text, show a band bar, or clear the text.
+- Options: "Tell me when there is a new version" check box.
+- After any CW or RTTY macro the cursor goes to the DX Callsign box.
+- Setup Wizard: shows the new settings and keys.
+
+Fixed
+- KG4 callsigns: only KG4 with two letters after the 4 is Guantanamo Bay; the others are USA.
+
 == 10.0.10 ==
 
 New
