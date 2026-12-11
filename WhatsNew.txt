@@ -1,3 +1,18 @@
+== 10.0.10 ==
+
+New
+- Cluster: a red * after a worked-before callsign means a new band or a new mode.
+- OmniRig: when it does not start, the message says why.
+- OmniRig: a "Close OmniRig and try again" button.
+
+Fixed
+- Send log to IARC: the "Uri string is too long" error is gone.
+- OmniRig: ticking CAT no longer stops the window for a minute.
+- CW Keyer and CW Decoder: closing them outside CW no longer keeps them closed in CW.
+
+Faster
+- Send log to IARC: the upload is about five times smaller.
+
 == 10.0.9 ==
 
 New
