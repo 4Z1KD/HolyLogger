@@ -1,3 +1,60 @@
+== 10.0.12 ==
+
+New
+- Tools > Check My Settings: shows what is set, what is missing, and a Set button for each.
+- Title bar: a green check mark when all is set, a red or orange "!" when something is missing.
+- View > Who Spotted Me: who heard or spotted you, from the cluster, RBN and PSK Reporter, with a map.
+- Alerts: alert on an entity, by its number or name.
+- Alerts: alert on a USA state.
+- Alerts: the ? button shows a sample of each kind of alert.
+- Cluster: point at the entity name to see why the spot is an alert.
+- Cluster: the state shows after a USA callsign, for example K5AAA (TX). Needs a QRZ subscription.
+- Cluster: 4 m has its own band button.
+- Cluster: the callsign of a worked entity is green.
+- CW and RTTY Decoder: a callsign confirmed by QRZ.com is bigger, with the same colors as in the cluster.
+- CW and RTTY Decoder: the QRZ card opens next to the callsign and says why it has that color.
+- CW and RTTY Decoder: a report such as 5NN is purple; double-click it to put it in RST-R.
+- CW Macros: AR, BT, SK and AS signs: type + = ] [ or {AR} {BT} {SK} {AS}.
+- CW Macros: > and < make part of a macro faster or slower.
+- CW Macros: ^ joins letters into one sign, for example ^VE.
+- CW Macros: Short numbers sends 003 as TT3 and 599 as 5NN.
+- CW Macros: {EXCHANGE#} is the same as #, the serial number.
+- CW Macros: a warning names the macros your radio cannot send.
+- Recordings: save as MP3 or WAV (Options > General).
+- Audio Messages: play MP3 and every common WAV file.
+- Record QSO and PLAY: always shown in SSB; click a gray button to open the setting it needs.
+- After an SSB voice message the cursor goes to the DX Callsign box.
+- Profiles: also hold the SSB Msg buttons, {RUN} programs, contest texts and contest radio commands.
+- Profiles: an exported profile also holds your Msg recordings.
+- Undo button: right-click > Remove Undo hides it; your changes stay.
+- What's New: a button that starts the Setup Wizard.
+- Setup Wizard: shows the new windows and settings.
+- User Manual: new subject, Cluster alerts.
+
+Fixed
+- Log table: the Delete key now really deletes the QSO, also with a callsign typed in.
+- Log table: every delete can be undone.
+- RST: the boxes take only a report, and N becomes 9.
+- RST: editing an FT8 QSO no longer changes +05 to 59+05.
+- Russian callsigns: the number after the / decides between European and Asiatic Russia.
+- Russian callsigns: Kaliningrad follows the ARRL rule; RI00ANT to RI99ANT are Antarctica.
+- Log Fixer: finds QSOs saved with the wrong entity under the old Russian rules.
+- Log Fixer: locator AA00JJ is no longer reported; it means no locator.
+- CW Keyer: at start it opens only when the radio is in CW.
+- CW Keyer: with no radio, it closes when you leave CW.
+- CW Keyer: the WPM shown is the speed being sent.
+- Callsign suggestions: the first click outside the list now works.
+- QRZ photo: the window opens only when there is a photo.
+- Cluster: the keyboard no longer paints a row blue.
+- IARC: On the air works again by itself after the server did not answer.
+- Google Drive Sync: a big log now reaches another computer also on slow internet.
+- Radio Control Panel: on a small screen it opens again where you left it.
+
+Faster
+- Saving a QSO: the wait after it is about three times shorter.
+- Closing HolyLogger: no more waiting for Google Drive; the sending finishes by itself.
+- QRZ photo: shows sooner.
+
 == 10.0.11 ==
 
 New
