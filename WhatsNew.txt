@@ -1,3 +1,17 @@
+== 10.0.14 ==
+
+New
+- Who Spotted Me: the radio frequency, a CW button and a CALL button at the bottom.
+- Who Spotted Me: CALL sends your CQ at 20 WPM, only in the CW part of the band.
+- Who Spotted Me: right-click CALL to change its text.
+- Who Spotted Me: dots and numbers coloured by strength, blue weak to red strong.
+- Who Spotted Me: zoom the map with the wheel, drag it, and the home button puts it back.
+- Who Spotted Me: click Signal to sort strongest or weakest first.
+- Who Spotted Me: the map help is behind the "?" button.
+
+Faster
+- Installing an update is quicker: Windows no longer makes a restore point first.
+
 == 10.0.13 ==
 
 New
