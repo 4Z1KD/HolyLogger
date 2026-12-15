@@ -1,3 +1,26 @@
+== 10.0.13 ==
+
+New
+- Alerts: alert on a CQ zone or an ITU zone.
+- Alerts: a ? button explains how to use the Alerts window.
+- Update: a window shows the download, the time left, and a Cancel button.
+- Sync: the cloud turns while QSOs are sent or received.
+- Setup Wizard: new tours for entering a QSO and for the Cluster window.
+- Cabrillo: a new contest starts with the last contest's categories and operators.
+- Statistics: 4 m has its own row in the band tables and on the map.
+- New install: the map is shown and pinned.
+
+Fixed
+- KG4 with one or three letters is United States, also when Club Log is used.
+- Map: View > Map is the one place to show or hide it, and it is remembered.
+- Statistics: the QSO table says Total (include deleted); 100% is no longer cut off.
+- Upload on exit: the No button now says just "No".
+- Options > User Interface: the Map and Cluster boxes fit their text.
+
+Faster
+- Sync: a big sync no longer freezes the window.
+- Closing HolyLogger no longer waits for the sync.
+
 == 10.0.12 ==
 
 New
