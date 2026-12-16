@@ -1,3 +1,16 @@
+== 10.0.15 ==
+
+New
+- Cluster: a QRZ card shows when the mouse is on a callsign.
+- Cluster Settings: a tick turns the QRZ card on or off.
+- Alerts: click a heading to sort by callsign, entity or mode.
+- Alerts and Who Spotted Me: an arrow on a heading shows it can be sorted.
+- Statistics: the band table's Total says it includes deleted entities.
+
+Fixed
+- Contest zone: your own CQ and ITU zone now follow our country rules.
+- Upload queue window: when narrow, the Upload button and the callsigns stay in view.
+
 == 10.0.14 ==
 
 New
