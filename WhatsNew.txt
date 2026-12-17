@@ -1,3 +1,21 @@
+== 10.0.16 ==
+
+New
+- Spot button: fills in the callsign from the DX Callsign box; if the box is empty, the last QSO from the last 2 minutes.
+- Log Workshop: Group Edit changes many QSOs at once: my callsign, operator, grid, Holyland square, WWFF park, contest, frequency, band, comment, notes.
+- Date and Time: a lock shows Auto (clock sets them), a pencil shows Manual; click it to switch.
+- Light red marks what you type by hand; light blue marks what the clock or radio sets.
+- Options > CW: a start speed, set on the radio when the program starts.
+- CW Macros: a macro may be 100 letters long (was 50).
+- Country: the ARRL DXCC list decides start dates, zones and continents.
+- Log Fixer: says when our own country rule decided the country.
+
+Fixed
+- Tables: Date and Time sort together by the real QSO time.
+- Matrix: FT8 and other digital modes tick the Digi row, not SSB.
+- Voice Msg: a warning when the radio does not answer, instead of sending silently.
+- OmniRig: a clear message when it is installed but Windows cannot start it.
+
 == 10.0.15 ==
 
 New
