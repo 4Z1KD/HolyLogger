@@ -1,3 +1,9 @@
+== 10.0.17 ==
+
+Fixed
+- Date and Time: when locked (Auto) they cannot be changed; click the lock to set them yourself.
+- CW start speed: a new speed picked in Options goes to the radio when Options closes.
+
 == 10.0.16 ==
 
 New
