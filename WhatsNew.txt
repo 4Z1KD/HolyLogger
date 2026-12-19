@@ -1,3 +1,13 @@
+== 10.0.19 ==
+
+New
+- DX Callsign: ?SL finds 4Z5SL; one ? at the start stands for any number of letters.
+
+Fixed
+- DX Callsign list: Enter puts the chosen call in the box; a second Enter logs it.
+- DX Callsign: a QSO with a ? in the callsign is not logged.
+- CW decoder: the QRZ card no longer covers the callsign.
+
 == 10.0.18 ==
 
 New
