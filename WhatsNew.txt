@@ -1,3 +1,8 @@
+== 10.0.23 ==
+
+New
+- Keyboard: hold a message key and its button on the screen goes in, then pops up when the repeat starts.
+
 == 10.0.22 ==
 
 New
