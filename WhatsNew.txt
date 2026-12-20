@@ -1,3 +1,11 @@
+== 10.0.22 ==
+
+New
+- Repeating message: big green numbers below the message buttons count down to the next transmit.
+- Repeating message: Space stops the countdown.
+- Keyboard: hold F5 in voice for 1 second and the message repeats.
+- Keyboard: in CW, hold the key of a CQ macro for 1 second and it repeats.
+
 == 10.0.21 ==
 
 Fixed
