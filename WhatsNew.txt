@@ -1,3 +1,19 @@
+== 10.0.20 ==
+
+New
+- Bottom bar: Qso/Hour shows how many QSOs you made in the last 60 minutes.
+- Press Qso/Hour for a graph of the last 24 hours.
+- Voice and CW message buttons: hold one for 1 second and it repeats, until PTT, Esc or another press.
+- CW Macros window: set the wait between repeats, 1 to 60 seconds.
+- Map: right-click the area around the polar globe to choose its color.
+- DX Callsign: one ? anywhere stands for any number of characters; 4?DX finds 4Z4DX.
+- Callsign list: a new callsign you log is shared with all HolyLogger users, and theirs reach you.
+
+Changed
+- Bottom bar: the Time switch is gone; click the lock under Date or Time instead.
+- DX Callsign list: the first Enter only closes the list, the next Enter logs the QSO.
+- Map: the area around the polar globe starts blue, not black.
+
 == 10.0.19 ==
 
 New
