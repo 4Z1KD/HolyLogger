@@ -1,3 +1,11 @@
+== 10.0.21 ==
+
+Fixed
+- New version question: it now also comes at the start when another window, like the LoTW/eQSL notice, opens first.
+
+Changed
+- Log file: it now lists your settings, never your passwords, so a problem you report is easier to solve.
+
 == 10.0.20 ==
 
 New
