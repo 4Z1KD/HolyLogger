@@ -1,3 +1,23 @@
+== 10.0.24 ==
+
+New
+- Setup Wizard and User Manual: how to repeat a message, stop it, and set the wait between repeats.
+- Qso/Hour graph: the background shows day and night at your own locator.
+- Qso/Hour graph: move the mouse over it and the number follows the green line.
+- Options: Antenna Rotator, to turn your antenna from HolyLogger.
+- Profiles: your profiles now go to all your computers through Google Drive.
+- Setup Wizard: a voice reads every card.
+- Log Fixer: an Edit button on every row opens the QSO.
+- Log Fixer: you can list every QSO you have edited yourself.
+- Log Workshop: Deleted countries, at the top of the country list, finds QSOs with countries that no longer count.
+- Deleted countries now show a flag.
+
+Fixed
+- QSO edit window: you can now pick the country from a list.
+- Log Fixer: pressing Edit or ? no longer ticks Fix.
+- Log Fixer: a QSO you change again is checked again.
+- Main window: picking a country no longer puts its number in front of the name.
+
 == 10.0.23 ==
 
 New
