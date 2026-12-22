@@ -1,3 +1,25 @@
+== 10.0.25 ==
+
+New
+- Activity: POTA is on the list, with a box for your own park.
+- Parks, castles, islands, summits and lighthouses: a small arrow in the box opens the official list.
+- An empty box shows the places nearest to the locator.
+- The name of the chosen place shows beside the box.
+- A red box and a warning when your park is far from your locator.
+- Deleted countries show white on black in every table of QSOs.
+- Profile Manager: new buttons that say what they do, and (Active) beside the profile in use.
+- Profile Manager: Export can make a file for a friend, without your callsign and passwords.
+- Profiles on all your computers now also bring your eQSL accounts, recorded messages and column widths.
+- Setup Wizard: shows the Profile Manager and the Antenna Rotator.
+
+Fixed
+- CW macros from another computer or another profile are no longer lost at the start.
+- A missing profile no longer resets your settings.
+- ADIF: your own activity, like a castle or a lighthouse, now goes out as yours and not as the other station's.
+
+Changed
+- Profile Manager: Restore factory defaults is gone, because it erased macros.
+
 == 10.0.24 ==
 
 New
