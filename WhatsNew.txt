@@ -1,3 +1,20 @@
+== 10.0.30 ==
+
+New
+- Antenna Rotator: the Polar map shows where your antenna looks, and turns it.
+- Drag the yellow circle on the Polar map, and the antenna turns there.
+- Or type a callsign and click its short path or its long path.
+- Auto turn: the antenna turns by itself when you type a callsign.
+- Limited azimuth: the antenna never passes the direction you choose, so the cables are safe.
+- A red STOP button is on the map while the antenna turns.
+- Options, Antenna Rotator: a button tests the connection and tells you what is wrong.
+- Virtual rotator: try it all without an antenna.
+- Satellite mode: the main window shows the receive frequency beside the transmit frequency.
+- Setup Wizard and User Manual: how to set up the rotator and turn the antenna.
+
+Fixed
+- Options, Satellite: a number typed just before you close the window is now kept.
+
 == 10.0.25 ==
 
 New
