@@ -1,3 +1,33 @@
+== 10.0.37 ==
+
+New
+- Tools > Options > General: connect the radio with Omni-Rig or with Hamlib.
+- Hamlib comes with HolyLogger, and knows about 300 radios.
+- With Hamlib, other programs can use the radio at the same time.
+- Find my radio finds the COM port and the speed of your radio.
+- Tools > Radio Setup: the settings of your radio on one page, set from the computer.
+- Radio Setup works with the FT-710, FT-891, IC-7300, IC-7300MK2 and IC-7610.
+- Setup Profiles: save the settings of the radio under a name, and send them back with one click.
+- Main window: the S meter of your radio, under the RST boxes.
+- Main window: the DX Callsign box turns yellow when the station uses LoTW.
+- Edit QSO: a Paper QSL sent tick, for a paper card you sent.
+- The log and the Log Workshop show it in a new column, Paper Sent, at the far right.
+- Log Workshop: Paper sent finds the QSOs you sent a paper card for, or did not.
+- Audio Messages from this PC: the FT-891 is set for them in SSB, and set back when the message ends.
+- Satellite mode: the receive frequency can be typed, or moved with the mouse wheel. The transmit frequency follows it.
+- Satellite mode: the frequencies are shown to the Hz, also above 1 GHz.
+- Setup Wizard and User Manual: connecting the radio, Radio Setup, the S meter and paper cards.
+
+Fixed
+- FT8 with JTDX or WSJT-X: the earlier QSOs with the callsign you typed no longer disappear from the table after a second.
+- Google Drive Sync: a big log from another computer comes in much faster.
+- Google Drive Sync: the window no longer freezes for a few seconds every minute while a big log comes in.
+- Antenna Rotator: the pink arc on the map no longer shows when the antenna looks at the station by the long path.
+
+Changed
+- A profile changed on another computer comes in quietly, with no message. You see the changes at the next start.
+- Every drag bar: the handle is blue while it works, and grey while it is off.
+
 == 10.0.30 ==
 
 New
