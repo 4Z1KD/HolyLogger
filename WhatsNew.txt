@@ -1,3 +1,47 @@
+== 10.0.39 ==
+
+New
+- File > Backups & Restore: a Backup Now button.
+- Every QSO is now backed up at once, as you log it.
+- Extra copies of your backups can go to two folders, for example a cloud folder and an external drive.
+- Restore: HolyLogger asks if you want the QSOs you logged after the backup too.
+- Restore: Other Folder shows the backups you keep in another folder, for example on a new computer.
+- File > Import ADIF: bring in an ADIF file without opening the Log Manager.
+- Log table: right-click it and pick Choose Columns, to show or hide its columns. It is also in the View menu.
+- Log Workshop: it has its own Choose Columns too.
+- Radio Setup now works also with the FT-991, FT-991A, FTDX10, FTDX101, ID-5100, TS-590S and TS-590SG.
+- S meter: double-click it to write the strongest signal of the contact in RST S.
+- Matrix: 4 and 6 meters are now in it too.
+- Cluster: the Only button, under the bell, shows only the spots on your Alerts list.
+- Cluster: right-click the bell to turn the alerts off, and again to turn them on. Your list is kept.
+- Log Fixer: it finds country names with wrong capital letters, like israel or ISRAEL, and offers Israel.
+- CW Decoder: a new AI for weak signals. It reads more words right.
+- What's New: you can use HolyLogger while this window is open.
+- View menu: a green light shows which windows are open now.
+- Setup Wizard and User Manual: Import ADIF, choosing columns, the View menu, backups, the S meter and the Only button.
+
+Fixed
+- QSOs from JTDX, WSJT-X and other programs now go to eQSL, QRZ.com and Club Log at once, like the QSOs you type.
+- Google Drive Sync: it no longer goes on for ever, and no longer freezes the window, when QSOs came from another computer without their log.
+- These QSOs are kept, and go into their log when it arrives.
+- Cluster: an FT8 spot that was sent no longer shows the message that it was not sent.
+- UDP ports: no more message that a port could not be opened when you close HolyLogger and open it again at once.
+- LoTW: a QSO that LoTW refused is no longer marked as sent.
+- Import ADIF: stopping an import never deletes a QSO that is not from the file.
+- Import ADIF: names and comments with letters that are not English are now read right, also from programs that write them in another way.
+- Omni-Rig: when it closes, HolyLogger goes on and connects to it again by itself.
+- Hamlib: a radio above 2147 MHz now shows its frequency and can be tuned, for example QO-100 with SDR Console.
+
+Changed
+- Choose Columns: the main log and the Log Workshop now use the same names and the same order.
+- The frequency in the log always has at least three digits after the point: 14.200 and not 14.2.
+- Satellite mode: when you can type the receive frequency, it looks like a box to type in.
+- View menu: the Map, the Cluster and the Radio Control Panel are now the first windows in the list.
+- Factory Layout now opens the Radio Control Panel and the Cluster if they are closed.
+- My Layout now remembers which windows were open too. Choose Save My Layout once more, so it knows.
+- Radio Control Panel: the frequency is only shown there. The mouse wheel and the buttons still change it.
+- Omni-Rig starts together with HolyLogger, so the radio's frequency shows sooner.
+
 == 10.0.37 ==
 
 New
