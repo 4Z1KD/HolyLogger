@@ -1,3 +1,19 @@
+== 10.0.41 ==
+
+Changed
+- Factory Layout shows only the Radio Control Panel, the log and the Cluster. In CW, the CW Decoder is there too. Other windows close.
+- Save My Layout remembers all the windows that are open, their places and their sizes. My Layout puts them back. If you saved a layout before, save it once again.
+- A green light in View > Window Layout shows the layout you chose last. HolyLogger starts with that layout.
+- Worked-before line: the bands 60 meters, 2 meters and 70 cm are new. The dish is ticked for every satellite QSO. Each mode has a frame in its color.
+- Mode colors: SSB is blue, CW is red and digital modes are purple, in the Cluster, the log table and the Log Workshop.
+- UDP Ports Manager: it explains what to write to reach one program, one PC or every PC, with four example lines.
+- The Mode box has no arrow when the radio sets the mode.
+- The S meter has a white background, so it is easier to read.
+- Export ADIF: your park, and the park of the other station, are now also written where WWFF and POTA look for them.
+- Export ADIF: a contact with both a WWFF and a POTA park has the WWFF park there. The POTA site may then ask you for the park.
+- Export ADIF: the contest serial number is now also written as a number, like N1MM does.
+- Import ADIF: WWFF and POTA parks from other programs now go into the park fields of the QSO.
+
 == 10.0.40 ==
 
 Changed
