@@ -1,3 +1,18 @@
+== 10.0.44 ==
+
+New
+- Sound browser: every Browse button for a sound now shows all the sounds of a folder. Move with the arrow keys and hear each one, then click OK.
+- Sound browser: Find My Sounds finds the MP3 files on your computer, and the WAV files in Music, Documents, Desktop and Downloads. Tick MP3 files or WAV files to choose what you see.
+- Cluster Settings: the sound alerts can also play a WAV or MP3 file of your own.
+
+Changed
+- Alerts window: each line has the frame that its spots have in the Cluster. Purple is for your own lines, and green is for a certificate.
+- A DXpedition you are alerted on now has only its yellow frame. It has a purple frame only if it is on your Alerts list for another reason too.
+
+Fixed
+- Log Fixer: the note on a duplicate QSO now says how to remove it. First click Duplicate contact above, then tick Fix.
+- Log Fixer: you can minimize the window. It has its own button in the taskbar, and one click there brings it back.
+
 == 10.0.43 ==
 
 Changed
