@@ -1,3 +1,18 @@
+== 10.0.42 ==
+
+New
+- View > Window Layout: now you can have two layouts of your own, My Layout 1 and My Layout 2. Each one has its own Save. The layout you saved before is My Layout 1.
+- Links menu: HF Propagation Map opens DXView in your browser. It is a live map of the HF bands that are open now.
+- Options > General > Audio Alerts: HolyLogger can play a sound when a QSO is saved. Choose your own WAV or MP3 file, and its volume.
+
+Changed
+- CW Decoder: a better AI for strong signals and a better AI for weak signals. Both read more words right.
+
+Fixed
+- Worked-before line: after a QSO from JTDX or WSJT-X, the new band is marked at once.
+- Full screen: a window opened to the full screen no longer goes behind the Windows taskbar. The bottom scroll bar of the log is in view.
+- My Layout remembers a window that is open to the full screen. If you use one, save your layout once again.
+
 == 10.0.41 ==
 
 Changed
