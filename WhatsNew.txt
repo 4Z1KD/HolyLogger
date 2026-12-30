@@ -1,3 +1,52 @@
+== 10.0.45 ==
+
+New
+- Log Fixer: when O was typed for 0, or I for 1, in a DX locator (KO8O for KO80), the Log Fixer offers the right locator, if it is in the country of the QSO.
+- Log Fixer: for any other wrong DX locator it now says which sign is wrong.
+- Log Fixer: when a comment holds a WWFF park number, also with a small mistake (WWFF-0041 for 4XFF-0041), it shows the park's name. Tick Fix to put it in the WWFF field. The comment stays.
+- Log Statistics & Confirmations, Potential Certificates: click a certificate to see a table of what is confirmed on each band and in each mode. Click a number to open its QSOs.
+- Log Fixer: when a frequency is outside its band (24.000 on 12M), it shows the range of the band, and you can type the right frequency in the row.
+- Log Fixer: a Send email button. You can write to the developers while the Log Fixer is open.
+- Log Fixer: when a QSO is wrong entirely, press Edit and then Delete QSO. HolyLogger asks before it deletes, and Undo in the main window brings the QSO back.
+- S meter: right-click the bar to reset the strongest signal of this contact, for example after a strong noise.
+- Help > Support > Messages you sent: HolyLogger now keeps a copy of every message you send to the developers. Click a message to read it again.
+- Options > User Interface, Matrix: choose if the matrix shows all modes or only the current mode.
+- Options > Radio Control Panel, Band limits: a table shows where each band starts and ends, from the official ADIF list.
+- Matrix: a band you worked is green, as before. Yellow behind it means the QSO is also confirmed, by LoTW, QRZ.com, eQSL, Club Log or a paper card.
+- Options > General: Auto-save settings to active profile. It is on: HolyLogger saves your changes to the profile when you close it, and does not ask. Clear it if you want to be asked.
+
+Changed
+- Options > General: "Tell me when there is a new version" is now at the top of the page. Rest the mouse on UDP Ports Manager or ADIF Monitor Manager to read what it does.
+- Options > User Interface: "Use default grid for DXCC" was removed. It did nothing.
+- Options > User Interface: Show UTC clock and Lock My Callsign are no longer there. The clock always shows, and the lock is beside My Callsign in the main window.
+- CW decoder: strong signals are read better. One AI decoder now reads all signals, strong and weak.
+- CW decoder: the bold text of the AI decoder now comes sooner, about 3 seconds after the plain text. The newest letters may still change for a few seconds.
+- Band limits: all of HolyLogger now uses the same official list. 30M starts at 10.100, 17M starts at 18.068, and 60M is 5.060 to 5.450. The bands 2190M, 630M and 8M are new, and 1.2CM is now called 1.25CM.
+- HolyLogger always starts in CAT, also when it was closed in Manual. With no radio you can still type the frequency and choose the mode.
+- Radio Control: when Manual mode is on, the window now says so in red. Click Follow the radio to go back to CAT.
+- When the log is empty and there is a backup with QSOs, HolyLogger now asks before it brings the backup back. If you deleted your logs, choose No and they stay deleted.
+- The last backup that has QSOs is never deleted.
+- Log Fixer: the ? button now explains the problem of its own row (a wrong band, frequency, date and so on). It speaks of the country only when the country is the problem.
+- Help > User Manual, Cluster alerts: the colours are now on two pages, Callsign colours and Frame colours.
+- Radio Setup, voice messages in the radio: while a message plays, Play or Repeat becomes Stop. Click it again to stop the message.
+- Radio Setup, voice messages in the radio: when the radio is in CW or another mode that cannot play them, a red line tells you so. Click Change to SSB beside it.
+- The question about your profile when you close HolyLogger is shorter and clearer, with the buttons Save and Don't save.
+
+Fixed
+- DX Locator: when QRZ gives no locator for the station, the box stays empty. Before, it got the center of the country, and that went into the log. The map and the antenna direction still use the center.
+- CW speed: some Icom radios went back to their old speed by themselves. HolyLogger now sends your speed again. The speed knob on the radio still changes it.
+- Settings: when CAT is switched off and on again, HolyLogger connects to the radio again. Before, it needed a restart.
+- Spot window: your comment stays as you type it. Before, all its letters became capitals.
+- UE2 callsigns are Kaliningrad again, whatever letters follow (UE2SK).
+- Log Fixer report: the "Holylogger suggest" text is no longer cut in the middle.
+- Radio Setup: a chosen button stays blue when the mouse is on it.
+- Edit QSO: the window now opens with the band that is in the log, also when it does not match the frequency.
+- Log Fixer: clicking another kind of problem after a double-click on a line no longer gives an error.
+- Log Fixer: good locators in Sicily, and good 4-sign locators near a coast (JM76 for Malta), are no longer called wrong.
+- Log Fixer: when Club Log lists the exact callsign for another country, the Log Fixer now offers that country, also for a callsign with a stroke. Example: FR/T/F6KDF is Tromelin, not Reunion.
+- Log Fixer: when the country is wrong, the locator is checked only after the country is corrected.
+- Log Fixer, Check locators: it stops when QRZ refuses more questions, or when a free QRZ account gets no locators, and it tells you the true reason.
+
 == 10.0.44 ==
 
 New
