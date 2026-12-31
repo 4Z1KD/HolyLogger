@@ -1,3 +1,14 @@
+== 10.0.46 ==
+
+New
+- Options > User Interface, Matrix: choose who may confirm a QSO to make the band yellow: LoTW, eQSL, QRZ.com or Club Log. A paper card no longer makes it yellow.
+
+Changed
+- Import ADIF: HolyLogger no longer asks about uploading the new QSOs. It keeps what the file says. When the file does not say if a QSO was sent, the QSO is "Not sent". To upload these QSOs later, right-click the upload queue of the service in the Tools menu, choose View Queue and press Re-queue All.
+
+Fixed
+- Profiles on several computers: HolyLogger could ask which profile to keep although only this computer had changed it. It happened when HolyLogger was closed while it was sending the profile. It now knows its own copy and does not ask.
+
 == 10.0.45 ==
 
 New
