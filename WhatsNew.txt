@@ -1,3 +1,38 @@
+== 10.0.47 ==
+
+New
+- Options > HamQTH Service: HamQTH.com is a free callsign site. When QRZ gives no name or no locator, HolyLogger now asks HamQTH, while you log a QSO and in the Log Fixer (Check locators). You need a free HamQTH account: type its user name and password in the new page.
+- Options > User Interface, Matrix: a new tick, Paper card. A band with a paper card is white with a black frame. With a card and also LoTW, eQSL, QRZ or Club Log, it is half yellow and half white.
+- Options > User Interface, Matrix: choose which modes the matrix shows: SSB, CW, DIGI, any two of them or all.
+- Log Manager: a new button, Extract Database to ADIF. Choose the open database or a backup, and every log in it is saved as its own ADIF file, in the folder you choose. HolyLogger remembers the folder.
+
+Changed
+- Get All LoTW Confirmations: it now also brings the entities the ARRL has granted you, in the same press.
+- Statistics: a new Granted column in the LoTW folder and in the DXCC certificates. A gold G means that the ARRL has granted the entity.
+- Potential Certificates: What to do next is clearer. It says how many confirmed ones you still need on each band, what the ARRL has already granted you, which QSOs you did not upload yet, which QSOs with the USA have no state, and when the days of an award are over.
+- Import ADIF: HolyLogger no longer asks about uploading the new QSOs. It keeps what the file says. When the file does not say if a QSO was sent, the QSO is "Not sent". To upload these QSOs later, right-click the upload queue of the service in the Tools menu, choose View Queue and press Re-queue All.
+- Locators: HolyLogger now knows the area of every ham radio entity, islands included (before: 250 of the 340). A locator on a border is good for both countries.
+- Log Fixer: for every wrong DX locator, HolyLogger now looks for the right one by itself: first in your own log, then on QRZ.com and HamQTH.com. A station like SM6/DL1HTW is looked up with its full callsign first. When it finds none, you can fix by deleting only the wrong locator. The QSO stays.
+- Log Fixer: when Fix deletes something, the text now says "Fix by deleting".
+- Log Fixer: after you fix, delete or edit a QSO, the window stays in the kind of problem you chose, as long as it has QSOs left. Before, it went back to all the kinds.
+- Log Fixer: a callsign with a space or an odd sign inside, like "DF1P I", now gets a proposal without it: DF1PI. HolyLogger tells you if this callsign was found on QRZ.com or HamQTH.com. You decide if it is right.
+- Log Fixer, the ? button: when a QSO has more than one problem, the problem you chose is shown first, and the others are below, under their own title.
+- Statistics, Potential Certificates: every list of entities now shows the entity number beside the name. This is also in the lists "waiting for a confirmation" and "not worked", and in the file you save. The list of contacts that LoTW or eQSL has and your log does not also shows it.
+- WAS certificates: "Show the 50 states by band" opens a table with a line for every state and a column for every band: confirmed, worked or not worked. The two letters of the state are now beside its name.
+- Export ADIF: the file is now written as ADIF 3.1.8, the newest version (before: 3.1.4), and the message after the export shows it.
+- Export ADIF: tells you before the export when the log has mode names that are not official, and can open the Log Fixer. The file always holds exactly what is in the log.
+- Log Fixer: finds modes and submodes that are not official ADIF names. PSK31 becomes mode PSK, submode PSK31, and a submode that only repeats the mode, like SSB / SSB, is taken out.
+- Log Fixer: every kind of problem is answered by itself. Fixing one problem of a QSO no longer hides its other problems. A QSO that was fixed before and still has a problem is shown again.
+- Log Fixer: shows how many QSOs are in the table.
+- Log Fixer: click a column title to sort the table by it, and click again to turn the order around. A triangle shows which column sorts, and in which direction.
+- Log Fixer and Tools > Remove Duplicates: when a QSO is in the log twice, the one with more details stays. Before the other one is deleted, every detail that only it has is moved to the QSO that stays: RST, name, confirmations and more. When the two say different things, you see both, one above the other, and choose which one to keep.
+- User Manual: the Log Fixer part now explains all 40 kinds of problems, each with its number, and has a picture of the window.
+- Setup Wizard: a new step for HamQTH, and the cards tell you about the new things in the Log Fixer, the certificates and the matrix.
+- User Manual: easier to read. The letters are sharper, there is a line between the subjects, and every subject has a number, the same in the list and on the page.
+
+Fixed
+- Log Fixer: a good locator in Tasmania, in the north of Serbia, on Bornholm, on Lampedusa and in some other places is no longer called wrong.
+
 == 10.0.46 ==
 
 New
