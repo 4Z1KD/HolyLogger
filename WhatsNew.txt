@@ -1,3 +1,53 @@
+== 10.0.48 ==
+
+New
+- Cluster, Alerts window: a star in a callsign stands for any letters and digits. *WWA gives an alert for every callsign that ends with WWA, and 4X* for every callsign that begins with 4X.
+
+Changed
+- Log Fixer, "operation did not count": it now says that the QSO does not count for DXCC, and may still count for other awards, such as IOTA.
+- Log Fixer, "Entity did not exist on QSO date": Fix can now delete the QSO. You tick these rows one by one, and a question comes first.
+- Log Fixer, duplicate contacts: Edit now shows the two QSOs, one above the other, and you choose which one to keep. Yellow: the two say different things. Green: only one of them has it, and the QSO that stays gets it.
+- Hamlib: the radio can come from another program that holds it, such as TRXdeck. Choose "Program (NET rigctl)", the first one in the list of radios. No virtual COM port is needed. The address and the port can be changed in Open Hamlib.
+- Logs window: it stays open beside the main window. You can use the menus, log a QSO or write us a mail while it is open.
+- Logs window: it can no longer be made so small that buttons or columns are hidden.
+- DXCC certificates: "Show the entities by band" opens a table with a line for every entity and a column for every band: confirmed, worked or not worked. The eQSL and QRZ awards that count countries have it too.
+- Certificates, the 50 states by band: 160 m, 6 m, 2 m and 70 cm are now always shown, also before you worked a state there. The eQSL and QRZ awards show 60 m too. The ARRL does not count 60 m.
+- Log Fixer: "Check locators" is now "Full internet check". It looks up each callsign once, and compares the name, the state, the CQ zone, the ITU zone and the locator with your log. An empty one can be filled. Another state, zone or locator is yellow, "please check", because the internet says where the station is today. Nothing changes until you tick Fix. After you click a kind, it checks only the QSOs in the table. The button shows how many. A second click on the same kind no longer closes it: Show all kinds goes back.
+- Log Fixer: the message before a fix is short. After Cancel, no message about a saved copy is shown.
+- Faster start: the installer now prepares HolyLogger for your computer, once, in the background. The main window opens sooner. The first minute after the installation can still be slow.
+- CW decoder: the window opens at once. Before, HolyLogger stood still while the AI was loaded. Now the AI joins a moment later, and no sound is lost.
+- Log Fixer: for a wrong DX locator, HolyLogger no longer takes the locator of another QSO with the same station in your log: the station may have been in another place then. It looks for it on the internet, on QRZ.com and HamQTH.com.
+- Full-Log QRZ Service: it fills only an empty name or locator, asks QRZ once for each callsign, and tells you why when it stops early.
+- A station that works from another country, such as EA6/DK5ON, never gets the locator of its home. The antenna direction is to the country it works from.
+- Export Cabrillo, in the File menu and in the Log Manager, is gray when the log is not a contest log. Cabrillo is the file for a contest. For a normal log, use Export ADIF.
+- Round map: every spot is drawn once. The map opens and moves faster when there are many spots.
+- Cluster: the window answers you sooner while the first spots come in.
+- Tools > Remove Duplicates and the certificates with their table of bands and modes: faster with a large log.
+- Log Workshop: the country list shows every country once, with its official name and number, also countries you never worked. Before, it showed the names written in the log, so one country could be there twice.
+
+Fixed
+- Log Fixer: when Club Log does not know a callsign, and only cty.dat (which has no dates) says another country, the country in your log stays as it is. Example: N4GN in 2004, United States and not Puerto Rico.
+- Log Fixer: after "Do not change", another locator or a missing name from the internet is not shown again for that QSO.
+- Statistics, Get All ARRL Granted DXCC: it now ends as soon as the ARRL has answered. Before, it then read all your LoTW confirmations too, which could take many minutes.
+- Log Fixer: for a QSO with the mode DATA or DIGI and a submode such as FT2, it now offers the official mode: MFSK, submode FT2. A QSO with only DATA or DIGI, and no submode, is no longer listed, because nobody can know which mode it was.
+- Log Fixer, Tools > Remove Duplicates and Import ADIF: the same station worked once with your own callsign and once with another one, such as the callsign of an activity, is two contacts. HolyLogger no longer calls them duplicates.
+- Remove Duplicates: when two QSOs become one, the country name and its number always come from the same QSO. A QSO that still waits to be uploaded stays in the queue.
+- Mode FT4 and mode MFSK with submode FT4 are the same mode. An import no longer adds such a QSO twice.
+- QSOs from WSJT-X and JTDX keep the locator that the station sent.
+- Undo of a delete brings back the whole QSO.
+- Log Workshop and Log Fixer: when some of the chosen QSOs cannot be deleted or saved, all of them stay as they were, and the table shows it.
+- QRZ login: a password with a sign such as # or & now works. A wrong password is not sent again and again. When QRZ is busy, HolyLogger no longer thinks that it is logged in, and tries again at the next callsign.
+- QRZ: an answer that comes late no longer changes the next station you typed.
+- Cluster: after the connection was lost for a while, the alerts also ring for the spots of that time. One bad spot no longer hides the good spots that came with it.
+- Cluster: a country you worked on another computer no longer stays marked as needed.
+- CW decoder: after Clear, the old words no longer come back. The text stays when you choose another sound input.
+- Closing HolyLogger no longer waits for Google Drive. Choosing which profile to keep no longer stops the window.
+- Statistics: closing the window stops its download.
+- When you change the mode of an old QSO, a submode that does not fit it is taken out. Before, a QSO changed from FT4 to CW kept FT4 as its submode. Undo brings it back.
+- Cluster: the alert for a USA state is no longer missed when QRZ answers very fast.
+- DXCC certificates: the advice no longer says "not granted" about an entity that has a G in the Granted column.
+- My Layout: when a monitor is off, a window that filled it is left alone. It no longer covers the other monitor.
+
 == 10.0.47 ==
 
 New
