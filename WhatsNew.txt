@@ -1,3 +1,29 @@
+== 10.0.49 ==
+
+New
+- Log Fixer: a new kind, "Callsign of no known country". It shows the QSOs whose callsign belongs to no country, such as D1WA. Correct the callsign with Edit, or tick Do not change.
+- Log Fixer: two new kinds, "Impossible CQ zone" and "Impossible ITU zone". They show the QSOs with a zone that the country does not have, such as CQ zone 28 for the Czech Republic. Where the country has only one zone, Fix writes it.
+- Log Workshop: a new box, "Any text". It finds a text in any field of the QSO, such as the name, the QTH or the comment.
+- Potential Certificates: a new tab, "CQ WAZ". It shows how many of the 40 CQ zones you have confirmed for the WAZ (Worked All Zones) certificates: in any mode, in one mode, on one band, and on five bands together.
+
+Changed
+- Options: this window stays in front of the other HolyLogger windows until you close it.
+- Options > General: when you choose Hamlib while OmniRig is running, HolyLogger asks you at once if it may close OmniRig. Cancel stays with Omni-Rig.
+- Options > General, Hamlib: "Connecting to Hamlib..." is shown with a spinner for up to 30 seconds. Only then does it say what is wrong, and to click Find my radio.
+- Open Hamlib: after a good Test of the settings in use, HolyLogger connects again at once.
+- CW decoder and CW keyer: they no longer close and open again when you switch between Omni-Rig and Hamlib.
+- Certificates: the Paper QSL column is now called Paper QSL Conf, and its red X means "Not confirmed". It said "Not worked".
+- Options > General, Hamlib: the list of radios has a search box. Type a part of the name, for example 7300, and only the matching radios stay.
+- In that list, the line for a program such as TRXdeck is now called "Hamlib NET rigctl", and it is under H. It was "Program (NET rigctl)", the first one.
+- Main window, the log table: click any column title to sort by it, also Frequency, Band, RST, Mode and Exchange. Click Date to see the newest QSO on top again.
+- Other tables: bands, frequencies, reports and dates are now sorted in their real order, and not letter by letter: 160M, 80M, 40M.
+- DXCC certificates, the entities by band: a gold G shows what the ARRL has already granted.
+- Log Fixer: the other windows now work while it is open. During the Full internet check you can log QSOs as usual. A bar at the bottom of the main window shows how far it is, about how long it will still take, and when it is finished. Stop keeps what was found.
+- Log Fixer, Tools > Remove Duplicates and Import ADIF: two QSOs with different submodes, such as PSK31 and PSK63, are no longer duplicates.
+- Log Workshop, the State list: it now always shows the 50 states of the USA with their names, also those you never worked. After them come the states of other countries that your log has, each with its country.
+- Main window: a CQ or ITU zone that the country does not have is no longer taken from QRZ.com or HamQTH.com. The right zone stays, and a yellow message tells you about it.
+- Log Fixer, Full internet check: a CQ or ITU zone that the country does not have is no longer offered. Some stations have a wrong zone on their web page.
+
 == 10.0.48 ==
 
 New
